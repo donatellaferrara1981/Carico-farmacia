@@ -51,6 +51,12 @@ clinica ufficiale.
 
 **UO presenti:** Spinale (7 letti), Neuroriabilitazione GCA1, Neuroriabilitazione GCA3
 
+**Neuroriabilitazione — stanze per piano** (confermato da Donatella 07/12/2026):
+- **Piano 1:** Stanza Grande (13 letti), Stanza Piccola (5), **Sala Lunga (6)**, saletta di nuova apertura (5) → 29 posti
+- **Piano terra:** le altre stanze (16 degenti al 07/12/2026)
+- Nel GSO la Sala Lunga non riporta il piano: va SEMPRE contata nel Piano 1.
+- La saletta nuova nel GSO può comparire con stanze diverse (es. «Stanza Piccola Piano Terra»): i pazienti vanno attribuiti al Piano 1 secondo l'elenco fornito da Donatella.
+
 ## Checklist dimissione (SDO/DRG/PACA)
 La checklist di chiusura cartella è CRITICA per il rimborso economico del reparto.
 
